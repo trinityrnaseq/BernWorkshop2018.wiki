@@ -1,8 +1,8 @@
 Day 1
-*  [Day_1_Morning_DenovoAssembly](Day_1_Morning_DenovoAssembly)
-*  [Day_1_Afternoon_Quantitation](Day_1_Afternoon_Quantitation)
+*  [Morning: De novo Assembly](Day_1_Morning_DenovoAssembly)
+*  [Afternoon: Quantitation and Assembly Quality Assessment](Day_1_Afternoon_Quantitation)
 
 Day 2
-*  [Day_2_DiffExpression](Day_2_DiffExpression)
-*  [Day_2_FunctionalAnnotation](Day_2_FunctionalAnnotation)
+*  [Morning: Differential Expression Analysis](Day_2_DiffExpression)
+*  [Afternoon: Functional Annotation](Day_2_FunctionalAnnotation)
 
