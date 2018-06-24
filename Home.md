@@ -1,5 +1,7 @@
 # Welcome to the Bern Trinity Workshop Wiki!
 
+[Participant-Connection-Info](Participant-Connection-Info)
+
 # Agenda
 
 ## Day 1:
